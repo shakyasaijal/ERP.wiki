@@ -1,0 +1,8 @@
+- Leave Management
+- Payroll
+- Appraisals
+- Training
+- Recruitment and Hiring
+- Talents and Benefits
+- Attendance Management
+- CV Analysis
